@@ -15,11 +15,11 @@
       {{ $activo := eq .numero $e.tramo.numero }}
       {{ $h := printf "%.1f" (mul (div .tarifa $max) 100) }}
       <div class="step{{ if $activo }} now{{ end }}">
-        <div class="tip">Tramo {{ .numero }} · ${{ partial "num.html" (dict "valor" .tarifa) }}/h · {{ partial "fecha.html" (dict "t" (time.AsTime .desde)) }} – {{ partial "fecha.html" (dict "t" (time.AsTime .hasta)) }}{{ with .nota }} · {{ . }}{{ end }}{{ if $activo }} · vigente{{ end }}</div>
+        <div class="tip">Tramo {{ .numero }} · ${{ partial "num.html" (dict "valor" .tarifa) }}/h · {{ partial "fecha.html" (dict "t" (time.AsTime .desde)) }} – {{ partial "fecha.html" (dict "t" (time.AsTime .hasta)) }}{{ with .nota }} · {{ . }}{{ end }}{{ if $activo }} · al cierre{{ end }}</div>
         <div class="cap">${{ partial "num.html" (dict "valor" .tarifa) }}<span>/h</span></div>
         <div class="block" style="height:{{ $h }}%"></div>
         <div class="tag">
-          <b>Tramo {{ .numero }}{{ if $activo }} · hoy{{ else if .nota }} · suelo{{ end }}</b>
+          <b>Tramo {{ .numero }}{{ if $activo }} · al cierre{{ else if .nota }} · suelo{{ end }}</b>
           {{ partial "fecha.html" (dict "t" (time.AsTime .desde)) }} – {{ partial "fecha.html" (dict "t" (time.AsTime .hasta)) }}
         </div>
       </div>

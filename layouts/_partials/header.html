@@ -10,8 +10,8 @@
       {{ else }}
         <span class="live live--off">● SIN EMPEZAR</span>
       {{ end }}
-      <span>Crónica de {{ $e.total }} días</span>
-      <span>{{ partial "fecha.html" (dict "t" $e.inicio) }} → {{ partial "fecha.html" (dict "t" $e.fin) }} {{ $e.fin.Format "2006" }}</span>
+      <span>Crónica: {{ $e.dia }} de {{ $e.total }} días previstos</span>
+      <span>{{ partial "fecha.html" (dict "t" $e.inicio) }} → {{ partial "fecha.html" (dict "t" $e.cierre) }} {{ $e.cierre.Format "2006" }}</span>
       <span>Con registro previo</span>
     </div>
 

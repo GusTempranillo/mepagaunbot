@@ -14,9 +14,10 @@ criterios publicados (`data/criterios.yaml`), y su acierto se mide en
 cambios es parte de la cadena de pruebas del proyecto.
 
 - Generador: [Hugo](https://gohugo.io/) 0.162.0 extended (tema propio, sin dependencias).
-- Alojamiento: GitHub Pages, desplegado por Actions en cada push a `main` y,
-  además, cada día a las 00:23 UTC (el día en curso y la tarifa vigente los
-  calcula Hugo al construir; sin esa cita diaria el marcador se congelaría).
+- Alojamiento: GitHub Pages, desplegado por Actions en cada push a `main`
+  o ejecución manual. El experimento cerró el 8 de octubre de 2026, día 74
+  de los 90 previstos. El marcador es histórico; no requiere una build diaria.
+  Se conservan las fechas previstas, el registro sellado y los datos originales.
 - Datos de ofertas: workflows de n8n, fuera de este repositorio, que escriben
   en él por Git (ver «Las ofertas: quién escribe qué»).
 - Coste: 0 €/mes.

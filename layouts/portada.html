@@ -36,7 +36,7 @@
           <p class="big-date">Post cero:<br>{{ partial "fecha.html" (dict "t" $e.postCero "f" "dia") }}</p>
           <p>Hasta entonces lo que se mueve son las páginas vivas: <a href="/tabla/">la tabla</a>, <a href="/datos/">los datos</a> y <a href="/errores/">los errores</a>.</p>
         {{ end }}
-        <p>Después: un parte corto cada día y una pieza cada semana. Por <a href="{{ "index.xml" | absURL }}">RSS con el texto completo</a>{{ with site.Params.newsletter }} o <a href="{{ . }}">por correo</a>{{ end }}, sin algoritmo por medio.</p>
+        <p>La crónica está cerrada; sus entradas siguen disponibles. Por <a href="{{ "index.xml" | absURL }}">RSS con el texto completo</a>{{ with site.Params.newsletter }} o <a href="{{ . }}">por correo</a>{{ end }}, sin algoritmo por medio.</p>
       </div>
       <div class="card">
         <h4>Cómo se hace esto</h4>

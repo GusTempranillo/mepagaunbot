@@ -3,8 +3,8 @@
 <div class="wrap">
   <article class="prose">
     <div class="sechead">
-      <h2>Datos · página viva</h2>
-      <span class="note" style="margin:0">Actualizado {{ $e.actualizado }}</span>
+      <h2>Datos · archivo histórico</h2>
+      <span class="note" style="margin:0">Cierre {{ $e.cierre.Format "02-01-2006" }}</span>
     </div>
     <h3 class="title">{{ .Title }}</h3>
     {{ with .Params.resumen }}<p class="deck">{{ . }}</p>{{ end }}
@@ -30,7 +30,7 @@
               <td>${{ partial "num.html" (dict "valor" .tarifa) }}/h</td>
               <td>{{ partial "fecha.html" (dict "t" (time.AsTime .desde) "f" "iso") }}</td>
               <td>{{ partial "fecha.html" (dict "t" (time.AsTime .hasta) "f" "iso") }}</td>
-              <td>{{ if $activo }}vigente{{ else if gt (time.AsTime .desde).Unix now.Unix }}pendiente{{ else }}cerrado{{ end }}{{ with .nota }} · {{ . }}{{ end }}</td>
+              <td>{{ if $activo }}tramo al cierre{{ else }}tramo anterior{{ end }}{{ with .nota }} · {{ . }}{{ end }}</td>
             </tr>
           {{ end }}
         </tbody>
